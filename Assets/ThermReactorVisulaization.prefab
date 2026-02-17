@@ -1,0 +1,189 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3191084183472715461
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 275064869494678015}
+  m_Layer: 0
+  m_Name: ThermReactorVisulaization
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &275064869494678015
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3191084183472715461}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 298.973, y: 363.259, z: 90}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 8851037805998214406}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &9034091660403731181
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 275064869494678015}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 9ef9a7fb01cc0924d8deeba27745305a, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9ef9a7fb01cc0924d8deeba27745305a, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9ef9a7fb01cc0924d8deeba27745305a, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9ef9a7fb01cc0924d8deeba27745305a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 299
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9ef9a7fb01cc0924d8deeba27745305a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 87.758
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9ef9a7fb01cc0924d8deeba27745305a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 447.44
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9ef9a7fb01cc0924d8deeba27745305a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9ef9a7fb01cc0924d8deeba27745305a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9ef9a7fb01cc0924d8deeba27745305a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9ef9a7fb01cc0924d8deeba27745305a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9ef9a7fb01cc0924d8deeba27745305a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9ef9a7fb01cc0924d8deeba27745305a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9ef9a7fb01cc0924d8deeba27745305a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 9ef9a7fb01cc0924d8deeba27745305a, type: 3}
+      propertyPath: m_Name
+      value: thermal
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: -7660903574268416854, guid: 9ef9a7fb01cc0924d8deeba27745305a, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6633477620510410348}
+  m_SourcePrefab: {fileID: 100100000, guid: 9ef9a7fb01cc0924d8deeba27745305a, type: 3}
+--- !u!4 &262481015907196654 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -73447823416200189, guid: 9ef9a7fb01cc0924d8deeba27745305a, type: 3}
+  m_PrefabInstance: {fileID: 9034091660403731181}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &6542854978294343271 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2851738918553881738, guid: 9ef9a7fb01cc0924d8deeba27745305a, type: 3}
+  m_PrefabInstance: {fileID: 9034091660403731181}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &7234241968592368738 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1817970174973009551, guid: 9ef9a7fb01cc0924d8deeba27745305a, type: 3}
+  m_PrefabInstance: {fileID: 9034091660403731181}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &7561695823908243015 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -7660903574268416854, guid: 9ef9a7fb01cc0924d8deeba27745305a, type: 3}
+  m_PrefabInstance: {fileID: 9034091660403731181}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &6633477620510410348
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7561695823908243015}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e7dfdf8a80700cb4d8475c737126271d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Thermal.ThermalReactorController
+  ReactorLength_m: 2
+  AxialCells: 120
+  TubeCount: 19
+  InletTemperature_C: 300
+  CoolantTemperature_C: 220
+  CoolantFlowRate_Lmin: 25
+  FeedFlowRate_kgph: 6
+  Pressure_bar: 10
+  H2_CO2_Ratio: 4
+  CatalystActivity_pct: 100
+  CatalystActivity: 1
+  UA_per_m: 1200
+  ThermalInertia: 1
+  VizTmin_C: 150
+  VizTmax_C: 750
+  Contrast: 3
+  Gamma: 0.78
+  Patchiness: 0.75
+  HotspotStrength: 1.35
+  ThermalGlow: 1.25
+  ShellSolid: 1
+  ShellAlpha: 0.22
+  PipesAlpha: 0.95
+  CoolantVolumeAlpha: 0.12
+  ForceThermalMaterials: 1
+  ThermalOverlayEnabled: 1
+  ShellVisible: 1
+  InternalsVisible: 1
+  PipesVisible: 1
+  ReactantInlet: {fileID: 262481015907196654}
+  ProductOutlet: {fileID: 6542854978294343271}
+  CoolantInlet: {fileID: 9161997077158888052}
+  CoolantOutlet: {fileID: 7234241968592368738}
+  _OutletTemperature_C: 0
+  _CO2_Conversion: 0
+  _OutletCH4_molFrac: 0
+  _OutletH2_molFrac: 0
+  _OutletCO2_molFrac: 0
+  _OutletH2O_molFrac: 0
+  _MaxTemperature_C: 0
+  _HotspotZ01: 0
+--- !u!4 &8851037805998214406 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 9ef9a7fb01cc0924d8deeba27745305a, type: 3}
+  m_PrefabInstance: {fileID: 9034091660403731181}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &9161997077158888052 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -9044783531081340775, guid: 9ef9a7fb01cc0924d8deeba27745305a, type: 3}
+  m_PrefabInstance: {fileID: 9034091660403731181}
+  m_PrefabAsset: {fileID: 0}

@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &9142272973884480714
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3360476446303504411}
+  - component: {fileID: 8693159702025806562}
+  m_Layer: 0
+  m_Name: thermal
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3360476446303504411
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9142272973884480714}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 193.65623, y: 199.01854, z: -215.92616}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8693159702025806562
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9142272973884480714}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e7dfdf8a80700cb4d8475c737126271d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Thermal.ThermalReactorController
+  ReactorLength_m: 2
+  AxialCells: 120
+  TubeCount: 19
+  InletTemperature_C: 300
+  CoolantTemperature_C: 220
+  CoolantFlowRate_Lmin: 25
+  FeedFlowRate_kgph: 6
+  Pressure_bar: 10
+  H2_CO2_Ratio: 4
+  CatalystActivity_pct: 100
+  CatalystActivity: 1
+  UA_per_m: 1200
+  ThermalInertia: 1
+  VizTmin_C: 150
+  VizTmax_C: 750
+  Contrast: 3
+  Gamma: 0.78
+  Patchiness: 0.75
+  HotspotStrength: 1.35
+  ThermalGlow: 1.25
+  ShellSolid: 1
+  ShellAlpha: 0.22
+  PipesAlpha: 0.95
+  CoolantVolumeAlpha: 0.12
+  ForceThermalMaterials: 1
+  ThermalOverlayEnabled: 1
+  ShellVisible: 1
+  InternalsVisible: 1
+  PipesVisible: 1
+  ReactantInlet: {fileID: 0}
+  ProductOutlet: {fileID: 0}
+  CoolantInlet: {fileID: 0}
+  CoolantOutlet: {fileID: 0}
+  _OutletTemperature_C: 0
+  _CO2_Conversion: 0
+  _OutletCH4_molFrac: 0
+  _OutletH2_molFrac: 0
+  _OutletCO2_molFrac: 0
+  _OutletH2O_molFrac: 0
+  _MaxTemperature_C: 0
+  _HotspotZ01: 0

@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: b3a8ee9a028a0714382a31463b667d01
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - profile: {instanceID: 0}
+  - characterImage: {instanceID: 0}
+  - diagnosisText: {instanceID: 0}
+  - recommendationText: {instanceID: 0}
+  - helloFace: {fileID: 21300000, guid: b05244193808bb34182307d516c5992e, type: 3}
+  - happyFace: {fileID: 21300000, guid: fa67f6c0caf94044791cd681c54f70e3, type: 3}
+  - thinkingFace: {fileID: 21300000, guid: 49de95bb8583df04895bf073f0b0439a, type: 3}
+  - warningFace: {fileID: 21300000, guid: cdbf00ec3a5601045bc644fa271b8694, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
